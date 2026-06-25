@@ -1,0 +1,45 @@
+from setuptools import find_packages, setup
+
+
+setup(
+    name="aimathkit",
+    version="0.1.0",
+    description="Practical AI math equations as usable Python functions.",
+    long_description=open("README.md", encoding="utf-8").read(),
+    long_description_content_type="text/markdown",
+    author="Tangible Research",
+    author_email="reyaanshsinha4@gmail.com",
+    url="https://github.com/TangibleResearch/AIMathKit",
+    project_urls={
+        "Source": "https://github.com/TangibleResearch/AIMathKit",
+        "Issues": "https://github.com/TangibleResearch/AIMathKit/issues",
+    },
+    license="MIT",
+    packages=find_packages(),
+    install_requires=["numpy>=1.24"],
+    python_requires=">=3.10",
+    keywords=[
+        "ai",
+        "math",
+        "numpy",
+        "transformers",
+        "machine-learning",
+        "quantization",
+        "hardware",
+        "education",
+    ],
+    classifiers=[
+        "Development Status :: 3 - Alpha",
+        "Intended Audience :: Developers",
+        "Intended Audience :: Education",
+        "Operating System :: OS Independent",
+        "Programming Language :: Python :: 3",
+        "Programming Language :: Python :: 3.10",
+        "Programming Language :: Python :: 3.11",
+        "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.13",
+        "Programming Language :: Python :: 3.14",
+        "Topic :: Education",
+        "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    ],
+)
